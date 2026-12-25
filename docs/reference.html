@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Exact power bank watt-hour examples, official air travel sources and a quick USB-C cable marking reference.">
+<link rel="canonical" href="https://portable-power-care.github.io/powerbank-wh-check/reference.html">
+<link rel="icon" href="data:,">
+<title>Power Bank Wh Conversion &amp; Label Reference (2026)</title>
+<style>
+  :root{color-scheme:light;--ink:#182e32;--muted:#4b6265;--accent:#155f50;--line:#d5e1dc;--tint:#eaf4ee}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);background:#fff;font:1rem/1.6 system-ui,sans-serif}
+  .wrap{width:min(100% - 2rem,53rem);margin-inline:auto}
+  a{color:var(--accent);text-underline-offset:.2em}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+  .skip{position:absolute;top:.5rem;left:.5rem;background:#fff;padding:.5rem;transform:translateY(-150%)}
+  .skip:focus{transform:translateY(0)}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem 1rem;padding-block:.85rem}
+  header strong{font-size:.875rem;letter-spacing:.04em}
+  header a{font-size:.875rem}
+  main{padding-block:clamp(1.75rem,5vw,3.75rem) 3rem}
+  h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.025em;margin:0}
+  h1{font-size:clamp(2.15rem,6vw,4rem);max-width:16ch}
+  h2{font-size:clamp(1.6rem,4vw,2.1rem)}
+  p{margin:.7rem 0 0}
+  .lede{max-width:62ch;color:var(--muted);font-size:1.05rem;margin-top:1rem}
+  .formula{display:block;margin:1.2rem 0 0;border-left:3px solid var(--accent);background:var(--tint);padding:.75rem 1rem;font-weight:700}
+  section{margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+  table{border-collapse:collapse;width:100%;margin-top:.8rem;background:#fff;text-align:left;font-variant-numeric:tabular-nums}
+  caption{text-align:left;color:var(--muted);font-size:.9rem;margin-bottom:.5rem}
+  th,td{padding:.52rem .65rem;border-bottom:1px solid var(--line)}
+  thead th{background:#f5f8f6}
+  .wh-table th:not(:first-child),.wh-table td{text-align:right;white-space:nowrap}
+  .wh-table th[scope=row]{white-space:nowrap}
+  td.near{background:var(--tint);font-weight:700;color:var(--accent)}
+  td.over{background:var(--accent);color:white;font-weight:700}
+  .note{color:var(--muted);font-size:.9rem}
+  .sources{margin:.7rem 0 0;padding-left:1.35rem}
+  .sources li+li{margin-top:.75rem}
+  .usb th:first-child{width:29%}
+  .citation{border:1px solid var(--line);padding:1rem;border-radius:.5rem;margin-top:.8rem}
+  .citation p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+  button{margin-top:1rem;border:0;background:var(--accent);color:#fff;border-radius:.35rem;padding:.65rem .9rem;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+  #copy-status{display:inline;margin-left:.65rem;color:var(--muted);font-size:.9rem}
+  @media(max-width:430px){th,td{padding:.46rem .28rem}.wh-table{font-size:.875rem}.usb{font-size:.92rem}.usb th:first-child{width:25%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to reference</a>
+<header><div class="wrap"><strong>PORTABLE POWER CARE</strong><a href="./index.html">Open the Wh calculator</a></div></header>
+<main class="wrap" id="main">
+  <h1>Power Bank Wh Conversion &amp; Label Reference (2026)</h1>
+  <p class="lede">Read the original label on the power bank first. If it lists Wh, use that printed rating. To convert a capacity in mAh, pair it with the nominal voltage for the same cells or pack. Leave Wh unknown if that voltage is missing, and never substitute the USB output voltage of 5 V.</p>
+  <p class="formula">Wh = mAh × matching nominal voltage (V) ÷ 1,000</p>
+
+  <section aria-labelledby="wh-title">
+    <h2 id="wh-title">Exact watt-hours by label rating</h2>
+    <table class="wh-table" aria-describedby="threshold-legend">
+      <caption>Results in Wh at each nominal voltage</caption>
+      <thead><tr><th scope="col">mAh</th><th scope="col">3.6 V</th><th scope="col">3.7 V</th><th scope="col">3.85 V</th></tr></thead>
+      <tbody data-wh-grid>
+        <tr><th scope="row">5,000</th><td>18</td><td>18.5</td><td>19.25</td></tr>
+        <tr><th scope="row">10,000</th><td>36</td><td>37</td><td>38.5</td></tr>
+        <tr><th scope="row">15,000</th><td>54</td><td>55.5</td><td>57.75</td></tr>
+        <tr><th scope="row">20,000</th><td>72</td><td>74</td><td>77</td></tr>
+        <tr><th scope="row">25,000</th><td>90</td><td>92.5</td><td class="near">96.25</td></tr>
+        <tr><th scope="row">27,000</th><td class="near">97.2</td><td class="near">99.9</td><td class="over">103.95*</td></tr>
+      </tbody>
+    </table>
+    <p class="note" id="threshold-legend">Bold values from 95 to below 100 Wh are within 5 Wh of the mathematical threshold. *103.95 Wh exceeds 100 Wh. Values are exact.</p>
+    <p class="note">Number formatting follows the Portable Power Care site update of December 25, 2026. Its Wh input recognizes English <code>1,000</code> and German <code>1.000</code> as one thousand and rejects leading zeros such as <code>01,000</code> or <code>01.000</code>.</p>
+    <p>See the <a href="https://portablepowercare.com/guides/power-bank-rated-capacity/">Power bank rated capacity and Wh calculator</a> for the distinction between stored energy and rated USB output capacity.</p>
+  </section>
+
+  <section aria-labelledby="air-title">
+    <h2 id="air-title">Air travel thresholds</h2>
+    <p>This table is a mathematical reference. Before travel, check the printed Wh rating and the current power-bank rules from the relevant aviation authority and the airline operating each flight. Carrier limits on quantity, carriage or use can be stricter.</p>
+    <ul class="sources">
+      <li><strong>IATA.</strong> The passenger guide lists up to two power banks rated at 100 Wh or less in carry-on baggage only. Its approval band above 100 Wh through 160 Wh applies to certain spare or installed batteries. The passenger guide lists power banks in that band as forbidden. <a href="https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf">IATA passenger guidance (PDF)</a></li>
+      <li><strong>FAA (United States).</strong> PackSafe gives a 100 Wh baseline for rechargeable lithium batteries and an airline-approval band above 100 Wh through 160 Wh for larger batteries. Spare batteries and power banks go in carry-on baggage. Confirm the operating airline’s specific power-bank limits. <a href="https://www.faa.gov/hazmat/packsafe/lithium-batteries">FAA PackSafe: Lithium Batteries</a></li>
+      <li><strong>Emirates.</strong> Its published baggage policy lists one power bank in the cabin with a visible rating and a 100 Wh maximum, with no use or recharging on board. Confirm acceptance directly for a unit marked exactly 100 Wh. <a href="https://www.emirates.com/us/english/before-you-fly/travel/dangerous-goods-policy/">Emirates dangerous goods policy</a></li>
+    </ul>
+    <p class="note">Sources checked <time datetime="2026-12-25">December 25, 2026</time>. Calculated Wh cannot establish permission to carry a power bank.</p>
+  </section>
+
+  <section aria-labelledby="usb-title">
+    <h2 id="usb-title">USB-C cable markings</h2>
+    <table class="usb">
+      <caption>Power rating and signal capabilities are separate specifications.</caption>
+      <thead><tr><th scope="col">Power mark</th><th scope="col">Charging ceiling</th><th scope="col">Data and video</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">60 W</th><td>20 V × 3 A</td><td>Check the specified data rate and video support.</td></tr>
+        <tr><th scope="row">Legacy 100 W</th><td>20 V × 5 A</td><td>Check both capabilities separately.</td></tr>
+        <tr><th scope="row">240 W</th><td>48 V × 5 A</td><td>Can be USB 2.0 at up to 480 Mbps. Display support requires a compatible cable and ports.</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Charging depends on the power profile supported by the source, cable and device. <a href="https://usb.org/cable_connector">USB-IF cable marking requirements</a></p>
+    <p>See the <a href="https://portablepowercare.com/guides/usb-c-cable-markings/">USB-C cable markings guide</a> for help checking wattage, data rate and display support.</p>
+  </section>
+
+  <section aria-labelledby="citation-title">
+    <h2 id="citation-title">Citation snippet</h2>
+    <div class="citation">
+      <p id="citation">Portable Power Care, Power Bank Wh Conversion &amp; Label Reference (2026).
+https://portable-power-care.github.io/powerbank-wh-check/reference.html
+Wh = mAh × matching nominal voltage (V) ÷ 1,000. At 27,000 mAh and 3.7 V the result is 99.9 Wh. Use the original printed rating and check current regulator and operating-carrier rules. A conversion cannot establish permission to fly.
+Official sources checked 2026-12-25:
+IATA: https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf
+FAA: https://www.faa.gov/hazmat/packsafe/lithium-batteries
+Emirates: https://www.emirates.com/us/english/before-you-fly/travel/dangerous-goods-policy/</p>
+      <button type="button" id="copy" hidden>Copy citation</button><span id="copy-status" role="status"></span>
+    </div>
+  </section>
+</main>
+<script>
+  'use strict';
+  const button = document.querySelector('#copy');
+  const citation = document.querySelector('#citation');
+  const status = document.querySelector('#copy-status');
+  button.hidden = false;
+
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(citation.textContent.trim());
+      status.textContent = 'Copied.';
+    } catch {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(citation);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Citation selected. Use your copy shortcut.';
+    }
+  });
+</script>
+</body>
+</html>
