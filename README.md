@@ -21,6 +21,8 @@ Open [docs/index.html](docs/index.html) directly in a modern browser supporting 
 
 [Open the energy notebook in your browser](https://portable-power-care.github.io/powerbank-wh-check/) to compare batteries, or use the local HTML file when you are offline.
 
+The [Power Bank Wh Conversion & Label Reference](docs/reference.html) collects exact example values, airline source links and a USB-C cable marking table.
+
 For the distinction between cell energy and rated USB output capacity, see [Portable Power Care’s capacity guide](https://portablepowercare.com/guides/power-bank-rated-capacity/).
 
 ## CSV contract
